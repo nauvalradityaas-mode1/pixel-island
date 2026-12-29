@@ -1,5 +1,5 @@
 // Buka dari simpanan dulu, lalu ambil versi terbaru di belakang layar.
-const C = "pulau-halaman-v28";
+const C = "pulau-halaman-v29";
 
 async function perbarui(url) {
   const r = await fetch(url, { cache: "no-cache" });
